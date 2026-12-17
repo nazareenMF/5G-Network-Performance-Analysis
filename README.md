@@ -1,5 +1,3 @@
-# 5G-Network-Performance-Analysis
-End-to-end 5G network performance analysis using Python: data cleaning, KPI dashboard and insights on speed, latency and connection stability.
 # 5G Network Performance Analysis
 
 An end-to-end data cleaning and exploratory analysis project on a 5G network performance dataset, built with Python, pandas and Jupyter Notebook.
