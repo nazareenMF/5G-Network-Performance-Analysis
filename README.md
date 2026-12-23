@@ -109,7 +109,7 @@ The cleaned dataset is saved as `5G_Network_Data_Cleaned.csv`.
 - [x] Data cleaning
 - [x] Feature engineering
 - [x] Outlier handling
-- [ ] Exploratory analysis and visualisations (carrier, location, band, device, signal and congestion comparisons)
+- [x] Exploratory analysis and visualisations (carrier, location, band, device, signal and congestion comparisons)
 - [ ] Key findings and recommendations
 
 ## Author
